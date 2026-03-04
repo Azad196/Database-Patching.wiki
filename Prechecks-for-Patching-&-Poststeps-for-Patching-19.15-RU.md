@@ -8,7 +8,7 @@
 # 3. Verify opatch utility version.
 <img width="1060" height="146" alt="image" src="https://github.com/user-attachments/assets/196a5b15-965b-4443-9cfc-b08cb0ec2515" />
 
-# 4. Unzip opatch file in /u04 location.
+# 4. Unzip Patch file in /u04 location.
 <img width="1036" height="97" alt="image" src="https://github.com/user-attachments/assets/ed4c4127-6477-4220-8b8a-d8c8673ba7f3" />
 <img width="1162" height="72" alt="image" src="https://github.com/user-attachments/assets/17ec364c-1301-4e2f-8b85-d4013acd5f56" />
 
